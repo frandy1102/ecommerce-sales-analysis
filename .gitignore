@@ -1,0 +1,22 @@
+# 仅在本地保存交易数据和 Power BI 模型
+数据/
+*.xlsx
+*.xls
+*.csv
+*.pbix
+*.pbit
+*.zip
+*.parquet
+*.log
+
+# 本地环境
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.idea/
+.vscode/
+.env*
+.DS_Store
+Thumbs.db
+run.sql
